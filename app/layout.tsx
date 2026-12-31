@@ -1,6 +1,5 @@
 import "./globals.css";
 import Header from "@/components/Header";
-import TabsNav from "@/components/TabsNav";
 import Footer from "@/components/Footer";
 import { getSiteData, SiteData } from "@/lib/data";
 import { themeInitScript } from "@/lib/theme-script";
@@ -29,7 +28,6 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           about={siteData.staticData.about}
           currently={siteData.staticData.currently}
         />
-        <TabsNav tabs={siteData.tabs} />
         {/* overflow-x-clip: Reveal's translateX start state would otherwise
             widen the page, letting mobile users pinch-zoom out past it. */}
         <main className="flex-1 overflow-x-clip bg-neutral-200 dark:bg-neutral-800">{children}</main>
